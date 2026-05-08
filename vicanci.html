@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vacancies</title>
+<link rel="stylesheet" href="vicanci.css">
+
+</head>
+./,.
+,<body>
+
+  <header>
+      <img class="ch" src="Gemini_Generated_Image_rdajlerdajlerdaj.png" width="120px"/>
+      <h1 class="camb">Cambridge Hospital</h1>
+      <div id="tag1">
+         <b><a href="Home.html">Home</a></b>
+         <b><a href="Services.html">Services</a></b>
+         <b><a href="Aboutus.html">About us</a></b>
+         <b><a href="Centers.html">Centers</a></b>
+         <b><a href="Contactus.html">Contact us</a></b>
+          <b><a href="Departments.html">Department</a></b>
+      </div>
+    </header>
+
+<div class="content">
+ <h1>Cambridge Hospital</h1>
+    <p>Career Opportunities</p>
+
+<div class="container">
+    <div class="title">
+        <h2>Current Vacancies</h2>
+        <p>Join our professional medical team</p>
+    </div>
+
+    <div class="jobs">
+
+        <div class="card">
+            <h3>Cardiologist</h3>
+            <p>We are looking for an experienced cardiologist to join our team.</p>
+            <button class="btn" onclick="openForm('Cardiologist')">Apply Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Nurse</h3>
+            <p>Qualified nurses required for ICU and general ward.</p>
+            <button class="btn" onclick="openForm('Nurse')">Apply Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Lab Technician</h3>
+            <p>Responsible for handling laboratory tests and reports.</p>
+            <button class="btn" onclick="openForm('Lab Technician')">Apply Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Receptionist</h3>
+            <p>Front desk management and patient handling.</p>
+            <button class="btn" onclick="openForm('Receptionist')">Apply Now</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal Form -->
+<div id="applyModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeForm()">&times;</span>
+        <h2>Apply for <span id="jobTitle"></span></h2>
+
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+            <textarea placeholder="Your Experience" required></textarea>
+            <button class="btn" type="submit">Submit Application</button>
+        </form>
+    </div>
+</div>
+</div>
+<footer>
+    <p>© 2026 Cambridge Hospital | All Rights Reserved</p>
+</footer>
+
+
+
+</body>
+<script src="vicanci.js"></script>
+</html>

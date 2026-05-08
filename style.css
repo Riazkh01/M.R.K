@@ -1,0 +1,407 @@
+/* --- Global Reset & Variables --- */
+:root {
+    --primary: #004a99;      /* Deep Medical Blue */
+    --secondary: #00a8e8;    /* Action Blue */
+    --accent: #f8f9fa;       /* Light Background */
+    --text-dark: #2d3436;    /* Soft Black */
+    --text-light: #636e72;   /* Grey Text */
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .brand-name {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation --- */
+.navbar {
+    
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 15px 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    
+    align-items: center;
+    width: auto;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-brand { 
+  margin: 0%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    
+    transition: transform 0.5s ease;
+   
+}
+.nav-brand:hover {
+    transform: translateY(-30px);
+}
+.nav-logo {
+      
+    margin-top: 50px;
+    margin-right: 250px;
+    height: 500px;
+    width: 500px;
+}
+
+.brand-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    margin-left: 100px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary);
+}
+
+.con{
+    margin-left: 650px;
+}
+
+.btn-contact {
+    background: var(--primary);
+    color: var(--white) !important;
+    padding: 10px 22px;
+    border-radius: 5px;
+    
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+}
+
+.hero-video-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+}
+
+.hero-content {
+    max-width: 800px;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.title-highlight {
+    color: var(--secondary);
+    display: block;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 35px;
+    font-weight: 300;
+}
+
+.btn {
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    display: inline-block;
+    transition: var(--transition);
+    margin: 0 10px;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    color: white;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,168,232,0.4);
+}
+
+/* --- Stats Section --- */
+.stats-section {
+    background: var(--primary);
+    padding: 60px 0;
+    color: white;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Benefits Section (Cards) --- */
+.benefits-section {
+    padding: 100px 0;
+    background: #fdfdfd;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-tag {
+    color: var(--secondary);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.benefit-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+}
+
+.benefit-image {
+    position: relative;
+    height: 200px;
+}
+
+.benefit-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.benefit-content {
+    padding: 30px;
+}
+
+.benefit-title {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.benefit-link {
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: 700;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* --- About Section --- */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.about-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-image-wrapper {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    background: linear-gradient(rgba(0,74,153,0.9), rgba(0,74,153,0.9)), url('your-bg.jpg');
+    background-size: cover;
+    padding: 80px 0;
+    color: white;
+    text-align: center;
+}
+
+.cta-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.btn-light {
+    background: white;
+    color: var(--primary);
+}
+
+.btn-outline {
+    border: 2px solid white;
+    color: white;
+}
+
+/* --- Footer --- */
+.footer {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 80px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.footer-brand h3 {
+    color: white;
+    margin-top: 10px;
+}
+
+.footer-logo {
+    height: 50px;
+    filter: brightness(0) invert(1); /* Makes logo white if it's dark */
+}
+
+.footer-title {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+}
+
+.footer-contact li {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 992px) {
+    .nav-links { display: none; } /* You'd trigger mobile-menu-btn here with JS */
+    .benefits-grid, .about-grid, .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-title { font-size: 2.5rem; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+}
